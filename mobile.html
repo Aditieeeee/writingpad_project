@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phone Drawing Controller</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Phone Drawing Controller</h1>
+      <p>Touch this screen to send drawing input to the laptop canvas.</p>
+    </header>
+
+    <div class="mobile-area" id="touchArea">
+      Touch and drag here to draw on the laptop.
+    </div>
+
+    <div class="mobile-controls">
+      <button id="connectBtn">Connect</button>
+      <span id="mobileStatus">Disconnected</span>
+    </div>
+  </div>
+
+  <script src="mobile.js"></script>
+</body>
+</html>
