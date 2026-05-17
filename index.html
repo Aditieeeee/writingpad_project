@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Draw with Mouse / Touchpad</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Draw with Mouse / Touchpad</h1>
+      <p>Use your laptop mouse or touchpad to draw. No touchscreen needed.</p>
+    </header>
+
+    <div class="toolbar">
+      <label>Color:
+        <input type="color" id="colorPicker" value="#000000" />
+      </label>
+      <label>Brush size:
+        <input type="range" id="sizePicker" min="1" max="30" value="4" />
+      </label>
+      <button id="eraserBtn">Eraser</button>
+      <button id="clearBtn">Clear</button>
+      <button id="saveBtn">Save Image</button>
+    </div>
+
+    <div class="phone-panel">
+      <div class="phone-info">
+        <strong>Phone input:</strong>
+        <p>Run the project from a local server and open <code>/mobile.html</code> on your phone using the same Wi-Fi network.</p>
+        <p id="phoneStatus">Phone status: disconnected</p>
+        <p id="phoneTip">Touch the phone screen to draw on the laptop canvas.</p>
+      </div>
+    </div>
+
+    <div class="canvas-container">
+      <canvas id="drawCanvas"></canvas>
+    </div>
+
+    <footer>
+      <p>Click and drag on the canvas to draw.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
